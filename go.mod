@@ -1,6 +1,6 @@
 module github.com/sebrandon1/mirrorbot
 
-go 1.27.3
+go 1.27.4
 
 require (
 	github.com/sebrandon1/go-toolbox v0.1.2
