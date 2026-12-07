@@ -3,7 +3,7 @@ module github.com/sebrandon1/mirrorbot
 go 1.27.4
 
 require (
-	github.com/sebrandon1/go-toolbox v0.1.2
+	github.com/sebrandon1/go-toolbox v0.1.4
 	github.com/slack-go/slack v0.36.0
 )
 
