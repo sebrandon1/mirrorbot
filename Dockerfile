@@ -5,7 +5,7 @@ WORKDIR /app
 COPY . .
 RUN go build -o mirrorbot main.go
 
-FROM --platform=$TARGETPLATFORM alpine:3.24
+FROM --platform=$TARGETPLATFORM alpine:3.25
 
 # Install Skopeo and ca-certificates
 RUN apk add --no-cache skopeo ca-certificates
