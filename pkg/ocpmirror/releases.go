@@ -66,9 +66,9 @@ func ListReleases(version string) ([]ReleaseInfo, error) {
 			})
 		}
 	}
-	// Sort releases by version string descending (latest first)
-	sort.Slice(releases, func(i, j int) bool {
-		return releases[i].Version > releases[j].Version
+	// Keep the mirror order for releases with the same precedence.
+	sort.SliceStable(releases, func(i, j int) bool {
+		return compareVersions(releases[i].Version, releases[j].Version) > 0
 	})
 	return releases, nil
 }
